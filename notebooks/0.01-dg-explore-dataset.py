@@ -41,9 +41,6 @@ test_ds = torchvision.datasets.CIFAR10(data_path, download=True, train=False, tr
 training_ds.classes
 
 # %%
-training_dl = DataLoader(
-
-# %%
 training_ds[0][1]
 
 # %%
